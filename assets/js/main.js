@@ -580,7 +580,7 @@
 
       form.classList.remove("was-validated");
 
-      const targetEmail = (config.socials && config.socials.email) || "your-email@example.com";
+      const targetEmail = (config.socials && config.socials.email) || "rakeshtrocky0987@gmail.com";
       const mailtoSubject = encodeURIComponent(`[Portfolio] ${subjectVal}`);
       const mailtoBody = encodeURIComponent(`Name: ${nameVal}\nEmail: ${emailVal}\n\n${messageVal}`);
       const mailtoLink = `mailto:${targetEmail}?subject=${mailtoSubject}&body=${mailtoBody}`;

@@ -21,28 +21,28 @@ window.PORTFOLIO_CONFIG = {
     "MCA Student | Python Developer | Software Developer"
   ],
 
-  // Social & Contact Details (Update these with your actual links anytime)
+  // Social & Contact Details
   socials: {
-    email: "your-email@example.com",
-    emailHref: "mailto:your-email@example.com",
-    github: "https://github.com/your-username",
-    githubDisplay: "github.com/your-username",
-    linkedin: "https://linkedin.com/in/your-username",
-    linkedinDisplay: "linkedin.com/in/your-username"
+    email: "rakeshtrocky0987@gmail.com",
+    emailHref: "mailto:rakeshtrocky0987@gmail.com",
+    github: "https://github.com/rocky143rakesh",
+    githubDisplay: "github.com/rocky143rakesh",
+    linkedin: "https://www.linkedin.com/in/rakesh-t-977834394",
+    linkedinDisplay: "linkedin.com/in/rakesh-t-977834394"
   },
 
   // Project Links (Replace with your repository and live demo URLs)
   projects: {
     gaming: {
-      github: "https://github.com/your-username/gaming-tournament-platform",
+      github: "https://github.com/rocky143rakesh/gaming-tournament-organization",
       demo: "" // Leave empty until deployed, or set to live URL
     },
     farm: {
-      github: "https://github.com/your-username/farm-management-system",
+      github: "https://github.com/rocky143rakesh",
       demo: ""
     },
     birthday: {
-      github: "https://github.com/your-username/personal-birthday-website",
+      github: "https://github.com/rocky143rakesh",
       demo: ""
     }
   },
