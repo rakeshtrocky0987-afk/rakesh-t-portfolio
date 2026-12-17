@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <!-- Core Metadata & Encoding -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Rakesh T | MCA Student, Python Developer &amp; Software Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Rakesh T — MCA student at Chanakya University, Bengaluru, and aspiring Python & Software Developer skilled in Python, Java, C, C++, PHP, Web Development, and SQL."
+  />
+  <meta
+    name="keywords"
+    content="Rakesh T, Software Developer, Python Developer, MCA Student, Chanakya University, Bengaluru Developer Portfolio, PHP, MySQL, Java, C++"
+  />
+  <meta name="author" content="Rakesh T" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#080B14" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rakesh T | Python &amp; Software Developer Portfolio" />
+  <meta
+    property="og:description"
+    content="MCA student at Chanakya University (BCA 9.5 CGPA, 2nd PUC 93%). Explore projects, technical skills, academic achievements, and contact details."
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- Performance Preconnects -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- Font Awesome 6 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+</head>
+<body class="is-loading">
+  <!-- Accessibility Skip Link -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- =========================================================
+       1. ANIMATED PRELOADER (RT Monogram)
+       ========================================================= -->
+  <div id="preloader" class="preloader" role="status" aria-label="Loading portfolio">
+    <div class="preloader-inner">
+      <div class="preloader-ring" aria-hidden="true"></div>
+      <div class="preloader-ring preloader-ring--outer" aria-hidden="true"></div>
+      <span class="preloader-monogram">RT</span>
+    </div>
+    <p class="preloader-caption">Initializing Portfolio</p>
+  </div>
+
+  <!-- Custom Desktop Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-outline" id="cursorOutline" aria-hidden="true"></div>
+
+  <!-- Animated Gradient Mesh & Floating Particles Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="gradient-orb orb-1"></div>
+    <div class="gradient-orb orb-2"></div>
+    <div class="gradient-orb orb-3"></div>
+    <div class="grid-overlay"></div>
+    <canvas id="particlesCanvas" class="particles-canvas"></canvas>
+  </div>
+
+  <!-- =========================================================
+       NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header">
+    <nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top navbar-dark" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home" aria-label="Rakesh T Home">
+          <span class="brand-badge">RT</span>
+          <span class="brand-text">RAKESH <span class="text-gradient">T</span></span>
+        </a>
+
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="toggler-bar"></span>
+          <span class="toggler-bar"></span>
+          <span class="toggler-bar"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <a
+                href="assets/resume/Rakesh_T_Resume.html"
+                class="btn btn-sm btn-neon-outline"
+                data-config-href="resumeUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-solid fa-file-arrow-down me-1"></i> Resume
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: HOME / HERO
+         ========================================================= -->
+    <section id="home" class="hero-section d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <!-- Hero Copy -->
+          <div class="col-lg-7 order-2 order-lg-1">
+            <div class="hero-pill reveal">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open to Software &amp; Python Developer Opportunities</span>
+            </div>
+
+            <h1 class="hero-title reveal" data-delay="100">
+              Hi, I'm <span class="text-gradient">Rakesh T.</span>
+            </h1>
+
+            <p class="hero-subtitle reveal" data-delay="160">
+              Building Digital Experiences Through Code.
+            </p>
+
+            <div class="typing-wrapper reveal" data-delay="220" aria-live="polite">
+              <span class="typing-prefix" aria-hidden="true">&gt;_</span>
+              <span id="typingText" class="typing-text">MCA Student | Python Developer | Software Developer</span>
+              <span class="typing-caret" aria-hidden="true">|</span>
+            </div>
+
+            <p class="hero-location reveal" data-delay="260">
+              <i class="fa-solid fa-location-dot text-neon-blue me-2"></i>
+              <span data-config-text="location">Bengaluru, Karnataka, India</span>
+              <span class="mx-2 opacity-50">&bull;</span>
+              <span>MCA @ <span data-config-text="university">Chanakya University</span></span>
+            </p>
+
+            <div class="hero-actions d-flex flex-wrap gap-3 mt-4 reveal" data-delay="320">
+              <a
+                href="assets/resume/Rakesh_T_Resume.html"
+                class="btn btn-neon-primary btn-lg"
+                data-config-href="resumeUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-solid fa-download me-2"></i>Download Resume
+              </a>
+              <a href="#projects" class="btn btn-glass btn-lg">
+                <i class="fa-solid fa-code me-2"></i>Explore Projects
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="hero-socials d-flex align-items-center gap-3 mt-4 pt-2 reveal" data-delay="380">
+              <span class="social-label">Connect:</span>
+              <a
+                href="https://github.com/your-username"
+                class="social-icon-btn"
+                data-config-href="socials.github"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub Profile"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a
+                href="https://linkedin.com/in/your-username"
+                class="social-icon-btn"
+                data-config-href="socials.linkedin"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn Profile"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a
+                href="mailto:your-email@example.com"
+                class="social-icon-btn"
+                data-config-href="socials.emailHref"
+                aria-label="Send Email"
+              >
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Profile Visual -->
+          <div class="col-lg-5 order-1 order-lg-2 text-center">
+            <div class="profile-frame-wrapper reveal" data-delay="180">
+              <div class="profile-glow-ring" aria-hidden="true"></div>
+              <div class="profile-card glass-card">
+                <img
+                  src="assets/img/profile-placeholder.svg"
+                  data-config-src="profileImage"
+                  alt="Profile image placeholder for Rakesh T"
+                  class="profile-img img-fluid"
+                  width="420"
+                  height="420"
+                />
+              </div>
+
+              <!-- Floating Stat Pills -->
+              <div class="floating-badge floating-badge--top glass-card">
+                <i class="fa-brands fa-python text-neon-blue"></i>
+                <div>
+                  <small>Career Focus</small>
+                  <strong>Python &amp; Software Dev</strong>
+                </div>
+              </div>
+              <div class="floating-badge floating-badge--bottom glass-card">
+                <i class="fa-solid fa-graduation-cap text-neon-purple"></i>
+                <div>
+                  <small>BCA Excellence</small>
+                  <strong>9.5 CGPA</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Cue -->
+      <a href="#about" class="scroll-cue" aria-label="Scroll down to About Me">
+        <span class="scroll-mouse"></span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: ABOUT ME
+         ========================================================= -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">01 / INTRODUCTION</span>
+          <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+          <p class="section-subtitle">
+            Dedicated computer applications postgraduate blending clean engineering principles with continuous curiosity.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch mt-2">
+          <div class="col-lg-7 reveal">
+            <article class="glass-card h-100 p-4 p-md-5 about-card">
+              <div class="d-flex align-items-center gap-3 mb-4">
+                <div class="icon-box">
+                  <i class="fa-solid fa-terminal"></i>
+                </div>
+                <div>
+                  <h3 class="h4 mb-1">Aspiring Python &amp; Software Developer</h3>
+                  <p class="text-secondary-custom mb-0 small">
+                    Master of Computer Applications (MCA) &bull; Chanakya University
+                  </p>
+                </div>
+              </div>
+
+              <p class="about-text">
+                I am <strong>Rakesh T</strong>, an MCA student at <strong>Chanakya University</strong> based in
+                <strong>Bengaluru, Karnataka, India</strong>. Backed by a strong academic foundation in my
+                Bachelor of Computer Applications (<strong>9.5 CGPA</strong>) and 2nd PUC (<strong>93%</strong>),
+                I am deeply passionate about programming, full-stack software development, algorithmic problem-solving,
+                and cybersecurity.
+              </p>
+
+              <p class="about-text mb-0">
+                My primary career goal is to grow as a <strong>Python Developer</strong> and
+                <strong>Software Developer</strong>, building reliable, well-structured, and secure applications.
+                Through hands-on projects using PHP, MySQL, JavaScript, and Bootstrap alongside core foundations in
+                Object-Oriented Programming, Data Structures, and Algorithms, I continuously refine my craft to solve
+                real-world engineering challenges.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-lg-5 reveal" data-delay="140">
+            <div class="glass-card h-100 p-4 p-md-5 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h5 mb-4 text-uppercase letter-spaced text-neon-blue">Quick Profile Snapshot</h3>
+                <ul class="list-unstyled profile-meta-list mb-0">
+                  <li>
+                    <span class="meta-icon"><i class="fa-solid fa-user"></i></span>
+                    <div>
+                      <small>Full Name</small>
+                      <strong>Rakesh T</strong>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="meta-icon"><i class="fa-solid fa-building-columns"></i></span>
+                    <div>
+                      <small>Current Program</small>
+                      <strong>MCA &mdash; Chanakya University</strong>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="meta-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                    <div>
+                      <small>Career Goal</small>
+                      <strong>Python / Software Developer</strong>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="meta-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                    <div>
+                      <small>Key Interests</small>
+                      <strong>Software Dev, Problem-Solving &amp; Cybersecurity</strong>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="meta-icon"><i class="fa-solid fa-location-dot"></i></span>
+                    <div>
+                      <small>Location</small>
+                      <strong data-config-text="location">Bengaluru, Karnataka, India</strong>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mt-4 pt-3 border-top border-glass d-flex align-items-center justify-content-between">
+                <span class="small text-secondary-custom">Core CS Concepts</span>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="chip-tag">OOP</span>
+                  <span class="chip-tag">DSA</span>
+                  <span class="chip-tag">Algorithms</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: EDUCATION
+         ========================================================= -->
+    <section id="education" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">02 / ACADEMIC JOURNEY</span>
+          <h2 class="section-title">My <span class="text-gradient">Education</span></h2>
+          <p class="section-subtitle">
+            A consistent track record of academic excellence in computer applications and analytical foundations.
+          </p>
+        </div>
+
+        <div class="timeline mt-5">
+          <!-- Timeline Item 1: MCA -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <span class="timeline-badge badge-active">Currently Pursuing</span>
+                <span class="timeline-institution">
+                  <i class="fa-solid fa-university me-1"></i> Chanakya University
+                </span>
+              </div>
+              <h3 class="h4 mb-2">Master of Computer Applications (MCA)</h3>
+              <p class="text-secondary-custom mb-3">
+                Advancing expertise in software architecture, Python development, database systems, algorithms,
+                and cybersecurity practices.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip-tag">Software Development</span>
+                <span class="chip-tag">Algorithms &amp; DSA</span>
+                <span class="chip-tag">Database Systems</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2: BCA -->
+          <div class="timeline-item reveal" data-delay="120">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <span class="timeline-badge badge-score">CGPA: 9.5</span>
+                <span class="timeline-institution">
+                  <i class="fa-solid fa-check-circle me-1"></i> Completed
+                </span>
+              </div>
+              <h3 class="h4 mb-2">Bachelor of Computer Applications (BCA)</h3>
+              <p class="text-secondary-custom mb-3">
+                Built a solid foundation in programming languages (C, C++, Java, Python, PHP), web technologies,
+                relational databases, and object-oriented software design.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip-tag">9.5 CGPA</span>
+                <span class="chip-tag">OOP &amp; DBMS</span>
+                <span class="chip-tag">Web Engineering</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3: 2nd PUC -->
+          <div class="timeline-item reveal" data-delay="220">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <span class="timeline-badge badge-score">Score: 93%</span>
+                <span class="timeline-institution">
+                  <i class="fa-solid fa-check-circle me-1"></i> Completed
+                </span>
+              </div>
+              <h3 class="h4 mb-2">2nd PUC (Pre-University Course)</h3>
+              <p class="text-secondary-custom mb-0">
+                Graduated with 93% aggregate, establishing strong analytical reasoning and problem-solving discipline.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: TECHNICAL SKILLS
+         ========================================================= -->
+    <section id="skills" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">03 / TECH STACK</span>
+          <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
+          <p class="section-subtitle">
+            Languages, web technologies, relational databases, developer tooling, and computer science fundamentals.
+          </p>
+        </div>
+
+        <!-- Interactive Category Filter -->
+        <div class="skill-filters d-flex flex-wrap justify-content-center gap-2 mt-4 mb-5 reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn active" type="button" data-filter="all">All Skills</button>
+          <button class="filter-btn" type="button" data-filter="programming">Programming</button>
+          <button class="filter-btn" type="button" data-filter="web">Web Development</button>
+          <button class="filter-btn" type="button" data-filter="database">Databases</button>
+          <button class="filter-btn" type="button" data-filter="tools">Tools &amp; Concepts</button>
+        </div>
+
+        <div class="row g-4" id="skillsGrid">
+          <!-- Category 1: Programming Languages -->
+          <div class="col-lg-6 skill-category-col reveal" data-category="programming">
+            <div class="glass-card skill-group-card h-100 p-4">
+              <div class="skill-group-header">
+                <div class="icon-box"><i class="fa-solid fa-code"></i></div>
+                <div>
+                  <h3 class="h5 mb-0">Programming Languages</h3>
+                  <small class="text-secondary-custom">Core &amp; Application Development</small>
+                </div>
+              </div>
+
+              <div class="skill-list mt-4">
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span><i class="fa-brands fa-python skill-icon text-neon-blue"></i> Python</span>
+                    <span class="skill-pct">90%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="90"></div></div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span><i class="fa-brands fa-java skill-icon text-neon-purple"></i> Java</span>
+                    <span class="skill-pct">82%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="82"></div></div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span><i class="fa-solid fa-c skill-icon text-neon-blue"></i> C</span>
+                    <span class="skill-pct">85%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="85"></div></div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span><i class="fa-solid fa-cubes skill-icon text-neon-purple"></i> C++</span>
+                    <span class="skill-pct">82%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="82"></div></div>
+                </div>
+
+                <div class="skill-item mb-0">
+                  <div class="skill-meta">
+                    <span><i class="fa-brands fa-php skill-icon text-neon-blue"></i> PHP</span>
+                    <span class="skill-pct">85%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="85"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Web Development -->
+          <div class="col-lg-6 skill-category-col reveal" data-category="web" data-delay="100">
+            <div class="glass-card skill-group-card h-100 p-4">
+              <div class="skill-group-header">
+                <div class="icon-box"><i class="fa-solid fa-globe"></i></div>
+                <div>
+                  <h3 class="h5 mb-0">Web Development</h3>
+                  <small class="text-secondary-custom">Responsive Interfaces &amp; Frontend</small>
+                </div>
+              </div>
+
+              <div class="skill-list mt-4">
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span><i class="fa-brands fa-html5 skill-icon text-neon-blue"></i> HTML5</span>
+                    <span class="skill-pct">95%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="95"></div></div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span><i class="fa-brands fa-css3-alt skill-icon text-neon-purple"></i> CSS3</span>
+                    <span class="skill-pct">90%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="90"></div></div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span><i class="fa-brands fa-js skill-icon text-neon-blue"></i> JavaScript</span>
+                    <span class="skill-pct">84%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="84"></div></div>
+                </div>
+
+                <div class="skill-item mb-0">
+                  <div class="skill-meta">
+                    <span><i class="fa-brands fa-bootstrap skill-icon text-neon-purple"></i> Bootstrap</span>
+                    <span class="skill-pct">90%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="90"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Databases -->
+          <div class="col-lg-6 skill-category-col reveal" data-category="database" data-delay="140">
+            <div class="glass-card skill-group-card h-100 p-4">
+              <div class="skill-group-header">
+                <div class="icon-box"><i class="fa-solid fa-database"></i></div>
+                <div>
+                  <h3 class="h5 mb-0">Databases</h3>
+                  <small class="text-secondary-custom">Data Modeling &amp; Querying</small>
+                </div>
+              </div>
+
+              <div class="skill-list mt-4">
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span><i class="fa-solid fa-server skill-icon text-neon-blue"></i> MySQL</span>
+                    <span class="skill-pct">88%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="88"></div></div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span><i class="fa-solid fa-hard-drive skill-icon text-neon-purple"></i> SQLite</span>
+                    <span class="skill-pct">84%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="84"></div></div>
+                </div>
+
+                <div class="skill-item mb-0">
+                  <div class="skill-meta">
+                    <span><i class="fa-solid fa-table skill-icon text-neon-blue"></i> SQL</span>
+                    <span class="skill-pct">90%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="90"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Developer Tools & CS Concepts -->
+          <div class="col-lg-6 skill-category-col reveal" data-category="tools" data-delay="180">
+            <div class="glass-card skill-group-card h-100 p-4">
+              <div class="skill-group-header">
+                <div class="icon-box"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <div>
+                  <h3 class="h5 mb-0">Developer Tools &amp; CS Concepts</h3>
+                  <small class="text-secondary-custom">Version Control, IDE &amp; Engineering Core</small>
+                </div>
+              </div>
+
+              <div class="skill-list mt-4">
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span><i class="fa-brands fa-git-alt skill-icon text-neon-blue"></i> Git &amp; GitHub</span>
+                    <span class="skill-pct">86%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="86"></div></div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span><i class="fa-solid fa-code-branch skill-icon text-neon-purple"></i> VS Code</span>
+                    <span class="skill-pct">92%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="92"></div></div>
+                </div>
+
+                <div class="skill-item mb-0">
+                  <div class="skill-meta">
+                    <span><i class="fa-solid fa-diagram-project skill-icon text-neon-blue"></i> OOP, Data Structures &amp; Algorithms</span>
+                    <span class="skill-pct">88%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" data-level="88"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: PROJECTS
+         ========================================================= -->
+    <section id="projects" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">04 / FEATURED WORK</span>
+          <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+          <p class="section-subtitle">
+            Full-stack web and database-driven applications built with clean architecture and responsive UI.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <!-- Project 1 -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="project-card glass-card tilt-card h-100 d-flex flex-column" data-tilt>
+              <div class="project-thumb">
+                <img
+                  src="assets/img/project-gaming.svg"
+                  alt="Gaming Tournament Management Platform interface illustration"
+                  class="img-fluid"
+                  loading="lazy"
+                  width="640"
+                  height="380"
+                />
+                <span class="project-category">Full-Stack Web App</span>
+              </div>
+
+              <div class="project-body p-4 d-flex flex-column flex-grow-1">
+                <h3 class="h5 mb-2">Gaming Tournament Management Platform</h3>
+                <p class="project-desc flex-grow-1">
+                  A structured tournament management web platform enabling player and team registrations, match
+                  scheduling, leaderboard updates, and MySQL-backed administrative control.
+                </p>
+
+                <div class="project-tags d-flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">Bootstrap</span>
+                </div>
+
+                <div class="project-links d-flex gap-2 mt-auto">
+                  <a
+                    href="https://github.com/your-username/gaming-tournament-platform"
+                    class="btn btn-sm btn-glass flex-fill"
+                    data-config-href="projects.gaming.github"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fa-brands fa-github me-1"></i> GitHub
+                  </a>
+                  <a
+                    href="#contact"
+                    class="btn btn-sm btn-neon-primary flex-fill"
+                    data-config-href="projects.gaming.demo"
+                    data-demo-link="gaming"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Live Demo
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 col-lg-4 reveal" data-delay="120">
+            <article class="project-card glass-card tilt-card h-100 d-flex flex-column" data-tilt>
+              <div class="project-thumb">
+                <img
+                  src="assets/img/project-farm.svg"
+                  alt="Farm Management System dashboard illustration"
+                  class="img-fluid"
+                  loading="lazy"
+                  width="640"
+                  height="380"
+                />
+                <span class="project-category">Management System</span>
+              </div>
+
+              <div class="project-body p-4 d-flex flex-column flex-grow-1">
+                <h3 class="h5 mb-2">Farm Management System</h3>
+                <p class="project-desc flex-grow-1">
+                  A relational database-powered web application designed to organize crop records, agricultural
+                  inventory, resource allocation, and daily farm operational tracking.
+                </p>
+
+                <div class="project-tags d-flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">MySQL</span>
+                </div>
+
+                <div class="project-links d-flex gap-2 mt-auto">
+                  <a
+                    href="https://github.com/your-username/farm-management-system"
+                    class="btn btn-sm btn-glass flex-fill"
+                    data-config-href="projects.farm.github"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fa-brands fa-github me-1"></i> GitHub
+                  </a>
+                  <a
+                    href="#contact"
+                    class="btn btn-sm btn-neon-primary flex-fill"
+                    data-config-href="projects.farm.demo"
+                    data-demo-link="farm"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Live Demo
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-6 col-lg-4 reveal" data-delay="220">
+            <article class="project-card glass-card tilt-card h-100 d-flex flex-column" data-tilt>
+              <div class="project-thumb">
+                <img
+                  src="assets/img/project-birthday.svg"
+                  alt="Personal Birthday Website UI illustration"
+                  class="img-fluid"
+                  loading="lazy"
+                  width="640"
+                  height="380"
+                />
+                <span class="project-category">Interactive Web</span>
+              </div>
+
+              <div class="project-body p-4 d-flex flex-column flex-grow-1">
+                <h3 class="h5 mb-2">Personal Birthday Website</h3>
+                <p class="project-desc flex-grow-1">
+                  An interactive celebratory web experience featuring dynamic server-rendered greetings, custom CSS
+                  animations, and JavaScript interactivity across desktop and mobile viewports.
+                </p>
+
+                <div class="project-tags d-flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">HTML</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+
+                <div class="project-links d-flex gap-2 mt-auto">
+                  <a
+                    href="https://github.com/your-username/personal-birthday-website"
+                    class="btn btn-sm btn-glass flex-fill"
+                    data-config-href="projects.birthday.github"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fa-brands fa-github me-1"></i> GitHub
+                  </a>
+                  <a
+                    href="#contact"
+                    class="btn btn-sm btn-neon-primary flex-fill"
+                    data-config-href="projects.birthday.demo"
+                    data-demo-link="birthday"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Live Demo
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: ACHIEVEMENTS
+         ========================================================= -->
+    <section id="achievements" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">05 / MILESTONES</span>
+          <h2 class="section-title">Academic <span class="text-gradient">Achievements</span></h2>
+          <p class="section-subtitle">
+            Verified academic performance and continuous growth in computer science and software engineering.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <!-- Counter Card 1: BCA CGPA -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="glass-card achievement-card text-center p-4 h-100">
+              <div class="achievement-icon mx-auto mb-3">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <div class="counter-value text-gradient">
+                <span class="counter" data-target="9.5" data-decimals="1">0</span>
+                <span class="counter-unit">CGPA</span>
+              </div>
+              <h3 class="h5 mt-2 mb-2">Bachelor of Computer Applications</h3>
+              <p class="text-secondary-custom small mb-0">
+                Achieved a 9.5 CGPA in BCA through consistent academic performance across programming, DBMS, and
+                core computer science coursework.
+              </p>
+            </div>
+          </div>
+
+          <!-- Counter Card 2: 2nd PUC -->
+          <div class="col-md-6 col-lg-4 reveal" data-delay="120">
+            <div class="glass-card achievement-card text-center p-4 h-100">
+              <div class="achievement-icon mx-auto mb-3">
+                <i class="fa-solid fa-medal"></i>
+              </div>
+              <div class="counter-value text-gradient">
+                <span class="counter" data-target="93" data-decimals="0">0</span>
+                <span class="counter-unit">%</span>
+              </div>
+              <h3 class="h5 mt-2 mb-2">2nd PUC Distinction</h3>
+              <p class="text-secondary-custom small mb-0">
+                Secured 93% in Pre-University examinations, demonstrating strong analytical aptitude and dedication.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3: Ongoing MCA & Certifications Slot -->
+          <div class="col-md-12 col-lg-4 reveal" data-delay="220">
+            <div class="glass-card achievement-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <div class="achievement-icon m-0 flex-shrink-0">
+                    <i class="fa-solid fa-certificate"></i>
+                  </div>
+                  <div>
+                    <h3 class="h5 mb-0">Academic Focus &amp; Certifications</h3>
+                    <small class="text-secondary-custom">Chanakya University &bull; Ongoing</small>
+                  </div>
+                </div>
+                <p class="text-secondary-custom small mb-3">
+                  Currently pursuing Master of Computer Applications (MCA) while building applied projects in PHP,
+                  MySQL, Python, and core algorithms.
+                </p>
+              </div>
+
+              <!-- Configurable Certifications Container (Populated from assets/js/config.js) -->
+              <div id="certificationsContainer" class="cert-box">
+                <div class="cert-empty-note">
+                  <i class="fa-regular fa-folder-open text-neon-blue me-2"></i>
+                  <span>Verified certifications can be added anytime in <code>assets/js/config.js</code>.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: CONTACT
+         ========================================================= -->
+    <section id="contact" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">06 / GET IN TOUCH</span>
+          <h2 class="section-title">Contact <span class="text-gradient">Me</span></h2>
+          <p class="section-subtitle">
+            Interested in internships, fresher software developer roles, or project collaboration? Let's connect.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-2 align-items-stretch">
+          <!-- Contact Info Column -->
+          <div class="col-lg-5 reveal">
+            <div class="glass-card h-100 p-4 p-md-5 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h4 mb-3">Let's Build Something Impactful</h3>
+                <p class="text-secondary-custom mb-4">
+                  Feel free to reach out via email, LinkedIn, or GitHub for software development opportunities in
+                  Bengaluru or remote collaborations.
+                </p>
+
+                <div class="contact-cards d-grid gap-3">
+                  <a
+                    href="mailto:your-email@example.com"
+                    class="contact-method-card"
+                    data-config-href="socials.emailHref"
+                  >
+                    <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                    <div>
+                      <small>Email</small>
+                      <strong data-config-text="socials.email">your-email@example.com</strong>
+                    </div>
+                  </a>
+
+                  <a
+                    href="https://linkedin.com/in/your-username"
+                    class="contact-method-card"
+                    data-config-href="socials.linkedin"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+                    <div>
+                      <small>LinkedIn</small>
+                      <strong data-config-text="socials.linkedinDisplay">linkedin.com/in/your-username</strong>
+                    </div>
+                  </a>
+
+                  <a
+                    href="https://github.com/your-username"
+                    class="contact-method-card"
+                    data-config-href="socials.github"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="contact-icon"><i class="fa-brands fa-github"></i></span>
+                    <div>
+                      <small>GitHub</small>
+                      <strong data-config-text="socials.githubDisplay">github.com/your-username</strong>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-4 pt-3 border-top border-glass small text-secondary-custom">
+                <i class="fa-solid fa-location-dot text-neon-blue me-2"></i>
+                <span data-config-text="location">Bengaluru, Karnataka, India</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="col-lg-7 reveal" data-delay="120">
+            <div class="glass-card h-100 p-4 p-md-5">
+              <h3 class="h4 mb-4">Send a Message</h3>
+              <form id="contactForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label">Your Name</label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      id="contactName"
+                      name="name"
+                      placeholder="Enter your name"
+                      required
+                      minlength="2"
+                      autocomplete="name"
+                    />
+                    <div class="invalid-feedback">Please enter your name (at least 2 characters).</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="form-label">Email Address</label>
+                    <input
+                      type="email"
+                      class="form-control custom-input"
+                      id="contactEmail"
+                      name="email"
+                      placeholder="name@example.com"
+                      required
+                      autocomplete="email"
+                    />
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="contactSubject" class="form-label">Subject</label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      id="contactSubject"
+                      name="subject"
+                      placeholder="Internship / Software Developer Opportunity"
+                      required
+                      minlength="3"
+                    />
+                    <div class="invalid-feedback">Please enter a subject (at least 3 characters).</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="contactMessage" class="form-label">Message</label>
+                    <textarea
+                      class="form-control custom-input"
+                      id="contactMessage"
+                      name="message"
+                      rows="5"
+                      placeholder="Write your message here..."
+                      required
+                      minlength="10"
+                    ></textarea>
+                    <div class="invalid-feedback">Please enter a message of at least 10 characters.</div>
+                  </div>
+
+                  <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2">
+                    <button type="submit" class="btn btn-neon-primary btn-lg">
+                      <i class="fa-solid fa-paper-plane me-2"></i>Send Message
+                    </button>
+                    <span class="small text-secondary-custom">
+                      <i class="fa-solid fa-lock me-1 text-neon-blue"></i> Client-side validated &amp; instant mail draft
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Form Feedback Banner -->
+                <div id="formFeedback" class="form-feedback mt-4 d-none" role="alert" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION 8: FOOTER
+       ========================================================= -->
+  <footer class="site-footer py-4">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 text-center text-md-start">
+        <p class="mb-0 footer-credit">
+          Designed &amp; Developed with <span aria-label="love" class="heart-pulse">&#10084;&#65039;</span> by <strong>Rakesh T.</strong>
+        </p>
+        <div class="d-flex align-items-center gap-3">
+          <a href="#home" class="footer-link">Home</a>
+          <a href="#skills" class="footer-link">Skills</a>
+          <a href="#projects" class="footer-link">Projects</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Button with Scroll Progress Ring -->
+  <button
+    id="backToTop"
+    class="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg class="progress-ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="progress-ring-track" cx="24" cy="24" r="21" />
+      <circle class="progress-ring-fill" id="scrollProgressCircle" cx="24" cy="24" r="21" />
+    </svg>
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Portfolio Configuration & Interactive Logic -->
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

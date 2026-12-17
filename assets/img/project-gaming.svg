@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="gBg" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1124" />
+      <stop offset="100%" stop-color="#141332" />
+    </linearGradient>
+    <linearGradient id="gAccent" x1="80" y1="60" x2="560" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#gBg)" />
+  <circle cx="520" cy="70" r="130" fill="#38BDF8" fill-opacity="0.12" />
+  <circle cx="110" cy="310" r="120" fill="#A855F7" fill-opacity="0.14" />
+
+  <!-- Bracket / Leaderboard UI mockup -->
+  <rect x="64" y="48" width="512" height="284" rx="18" fill="#080B14" fill-opacity="0.85" stroke="url(#gAccent)" stroke-opacity="0.45" stroke-width="1.5" />
+  <rect x="88" y="72" width="140" height="12" rx="6" fill="url(#gAccent)" fill-opacity="0.85" />
+  <rect x="464" y="68" width="88" height="22" rx="11" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-opacity="0.45" />
+
+  <!-- Tournament Bracket Nodes -->
+  <rect x="92" y="116" width="136" height="44" rx="10" fill="#11182C" stroke="#38BDF8" stroke-opacity="0.5" />
+  <rect x="106" y="132" width="80" height="10" rx="5" fill="#E2E8F0" fill-opacity="0.7" />
+
+  <rect x="92" y="182" width="136" height="44" rx="10" fill="#11182C" stroke="#38BDF8" stroke-opacity="0.3" />
+  <rect x="106" y="198" width="68" height="10" rx="5" fill="#94A3B8" fill-opacity="0.6" />
+
+  <rect x="92" y="252" width="136" height="44" rx="10" fill="#11182C" stroke="#A855F7" stroke-opacity="0.5" />
+  <rect x="106" y="268" width="84" height="10" rx="5" fill="#E2E8F0" fill-opacity="0.7" />
+
+  <path d="M228 138 H274 V171 H304 M228 204 H274 V171" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="2" />
+  <path d="M228 274 H274 V224 H304" stroke="#A855F7" stroke-opacity="0.6" stroke-width="2" />
+
+  <!-- Final Trophy Card -->
+  <rect x="304" y="146" width="244" height="118" rx="14" fill="#111932" stroke="url(#gAccent)" stroke-width="1.5" />
+  <circle cx="352" cy="205" r="24" fill="url(#gAccent)" fill-opacity="0.2" stroke="url(#gAccent)" stroke-width="1.5" />
+  <path d="M342 195 H362 V204 C362 210 357 215 352 215 C347 215 342 210 342 204 Z M352 215 V222 M345 222 H359" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" />
+  <rect x="392" y="182" width="122" height="12" rx="6" fill="#F8FAFC" fill-opacity="0.85" />
+  <rect x="392" y="204" width="90" height="9" rx="4.5" fill="#38BDF8" fill-opacity="0.65" />
+  <rect x="392" y="222" width="108" height="9" rx="4.5" fill="#A855F7" fill-opacity="0.55" />
+</svg>

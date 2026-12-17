@@ -1,0 +1,290 @@
+/* ==========================================================================
+   RAKESH T PORTFOLIO - ANIMATIONS & MICRO-INTERACTIONS
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. PRELOADER (RT Monogram)
+   -------------------------------------------------------------------------- */
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.15rem;
+  background: #080b14;
+  transition: opacity 0.55s ease, visibility 0.55s ease;
+}
+
+.preloader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.preloader-inner {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preloader-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2.5px solid transparent;
+  border-top-color: #38bdf8;
+  border-right-color: #a855f7;
+  animation: spinRing 1.3s linear infinite;
+}
+
+.preloader-ring--outer {
+  inset: -10px;
+  border-width: 1.5px;
+  border-top-color: transparent;
+  border-bottom-color: rgba(56, 189, 248, 0.55);
+  border-left-color: rgba(168, 85, 247, 0.55);
+  animation: spinRingReverse 2s linear infinite;
+}
+
+.preloader-monogram {
+  font-family: "Poppins", sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  background: linear-gradient(135deg, #38bdf8, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: pulseGlow 1.6s ease-in-out infinite;
+}
+
+.preloader-caption {
+  margin: 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+
+@keyframes spinRing {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinRingReverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.45));
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(168, 85, 247, 0.65));
+    transform: scale(1.06);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. ANIMATED GRADIENT BACKGROUND ORBS
+   -------------------------------------------------------------------------- */
+.orb-1 {
+  animation: floatOrbOne 18s ease-in-out infinite alternate;
+}
+
+.orb-2 {
+  animation: floatOrbTwo 22s ease-in-out infinite alternate;
+}
+
+.orb-3 {
+  animation: floatOrbThree 20s ease-in-out infinite alternate;
+}
+
+@keyframes floatOrbOne {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(90px, 70px) scale(1.12); }
+}
+
+@keyframes floatOrbTwo {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-80px, -60px) scale(1.1); }
+}
+
+@keyframes floatOrbThree {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(70px, -85px) scale(1.14); }
+}
+
+/* --------------------------------------------------------------------------
+   3. SCROLL REVEAL (FADE-IN & SLIDE-UP)
+   -------------------------------------------------------------------------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --------------------------------------------------------------------------
+   4. HERO & ICON MICRO-ANIMATIONS
+   -------------------------------------------------------------------------- */
+.typing-caret {
+  animation: blinkCaret 0.85s steps(1) infinite;
+}
+
+@keyframes blinkCaret {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.floating-badge--top {
+  animation: floatBadge 5.5s ease-in-out infinite;
+}
+
+.floating-badge--bottom {
+  animation: floatBadge 6.2s ease-in-out infinite reverse;
+}
+
+@keyframes floatBadge {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+.scroll-mouse::before {
+  animation: scrollWheel 1.9s ease-in-out infinite;
+}
+
+@keyframes scrollWheel {
+  0% { transform: translateY(0); opacity: 1; }
+  80% { transform: translateY(14px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 0; }
+}
+
+.skill-group-card:hover .icon-box i {
+  animation: iconPop 0.5s ease;
+}
+
+@keyframes iconPop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.22) rotate(6deg); }
+  100% { transform: scale(1); }
+}
+
+.heart-pulse {
+  display: inline-block;
+  animation: heartBeat 1.8s ease-in-out infinite;
+}
+
+@keyframes heartBeat {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.18); }
+  45% { transform: scale(1); }
+  65% { transform: scale(1.14); }
+}
+
+/* --------------------------------------------------------------------------
+   5. CUSTOM DESKTOP CURSOR
+   -------------------------------------------------------------------------- */
+.cursor-dot,
+.cursor-outline {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body.has-custom-cursor {
+    cursor: none;
+  }
+
+  body.has-custom-cursor a,
+  body.has-custom-cursor button,
+  body.has-custom-cursor input,
+  body.has-custom-cursor textarea {
+    cursor: none;
+  }
+
+  body.has-custom-cursor .cursor-dot,
+  body.has-custom-cursor .cursor-outline {
+    display: block;
+  }
+
+  .cursor-dot {
+    width: 8px;
+    height: 8px;
+    background: #38bdf8;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.85);
+    transition: opacity 0.2s ease, transform 0.15s ease;
+  }
+
+  .cursor-outline {
+    width: 34px;
+    height: 34px;
+    border: 1.5px solid rgba(168, 85, 247, 0.65);
+    background: rgba(56, 189, 248, 0.04);
+    transition: width 0.22s ease, height 0.22s ease, border-color 0.22s ease,
+      background-color 0.22s ease, opacity 0.2s ease;
+  }
+
+  body.cursor-hover .cursor-outline {
+    width: 50px;
+    height: 50px;
+    border-color: #38bdf8;
+    background: rgba(56, 189, 248, 0.1);
+  }
+
+  body.cursor-hover .cursor-dot {
+    transform: translate(-50%, -50%) scale(1.35);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. REDUCED MOTION ACCESSIBILITY
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .cursor-dot,
+  .cursor-outline {
+    display: none !important;
+  }
+
+  body.has-custom-cursor {
+    cursor: auto;
+  }
+}

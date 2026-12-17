@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#080B14" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="neonGrad" x1="40" y1="40" x2="380" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="silhouetteGrad" x1="210" y1="115" x2="210" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Base background -->
+  <rect width="420" height="420" rx="28" fill="#0B1020" />
+  <rect width="420" height="420" rx="28" fill="url(#grid)" />
+  <rect width="420" height="420" rx="28" fill="url(#bgGlow)" />
+
+  <!-- Outer subtle rings -->
+  <circle cx="210" cy="200" r="145" stroke="url(#neonGrad)" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="8 8" />
+  <circle cx="210" cy="200" r="118" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Stylized Developer Portrait Silhouette -->
+  <circle cx="210" cy="158" r="56" fill="url(#silhouetteGrad)" stroke="url(#neonGrad)" stroke-width="2" />
+  <path d="M108 370 C108 292, 152 246, 210 246 C268 246, 312 292, 312 370 Z" fill="url(#silhouetteGrad)" stroke="url(#neonGrad)" stroke-width="2" />
+
+  <!-- Subtle code motif badge -->
+  <rect x="135" y="328" width="150" height="36" rx="18" fill="#080B14" fill-opacity="0.88" stroke="url(#neonGrad)" stroke-width="1.5" />
+  <text x="210" y="351" text-anchor="middle" font-family="Poppins, Inter, sans-serif" font-size="14" font-weight="600" fill="#E2E8F0" letter-spacing="1.2">&lt;RAKESH T /&gt;</text>
+</svg>
