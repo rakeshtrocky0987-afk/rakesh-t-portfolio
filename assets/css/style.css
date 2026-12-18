@@ -1186,13 +1186,3 @@ a {
     justify-content: center;
   }
 }
-
-
-/* Off-screen contact-form honeypot; hidden from keyboard and assistive technology. */
-.contact-honeypot {
-  position: absolute !important;
-  left: -10000px !important;
-  width: 1px !important;
-  height: 1px !important;
-  overflow: hidden !important;
-}
