@@ -29,7 +29,7 @@ function doPost(e) {
   const email = cleanField_(params.email, 254);
   const subject = cleanField_(params.subject, 200);
   const message = cleanField_(params.message, 5000);
-  const emailIsValid = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);
+  const emailIsValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
   if (name.length < 2 || !emailIsValid || subject.length < 3 || message.length < 10) {
     return responsePage_("invalid", requestId, params.parentOrigin);
@@ -83,7 +83,7 @@ function cleanField_(value, maxLength) {
 
 function safeSheetText_(value) {
   // Prevent visitor-controlled text from being interpreted as a spreadsheet formula.
-  return /^[\\s]*[=+@-]/.test(value) ? "'" + value : value;
+  return /^[\s]*[=+@-]/.test(value) ? "'" + value : value;
 }
 
 function sha256Hex_(value) {
@@ -94,8 +94,8 @@ function sha256Hex_(value) {
 
 function responsePage_(status, requestId, parentOrigin) {
   const candidate = String(parentOrigin || "");
-  const isHttpsOrigin = /^https:\\/\\/[a-z0-9.-]+(?::\\d+)?$/i.test(candidate);
-  const isLocalOrigin = /^http:\\/\\/(localhost|127\\.0\\.0\\.1)(?::\\d+)?$/i.test(candidate);
+  const isHttpsOrigin = /^https:\/\/[a-z0-9.-]+(?::\\d+)?$/i.test(candidate);
+  const isLocalOrigin = /^http:\/\/(localhost|127\.0\.0\.1)(?::\\d+)?$/i.test(candidate);
   const targetOrigin = isHttpsOrigin || isLocalOrigin ? candidate : "*";
   const payload = JSON.stringify({
     type: "portfolio-contact-result",
