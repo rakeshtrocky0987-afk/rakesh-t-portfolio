@@ -33,3 +33,8 @@ Open `assets/js/config.js` to update:
 - `profileImage` (path to your headshot)
 - `projects` (GitHub repository URLs and live demo URLs)
 - `certifications` (optional array of verified certifications)
+
+
+## Contact Form and Message Log
+
+The contact section embeds the [Portfolio Contact Form](https://docs.google.com/forms/d/e/1FAIpQLSfXaPIHZfb7RtoJpws-zEuEBrFdT7zBhYtzDrClY1eESEPXBQ/viewform). Submissions are saved to the private [Rakesh Portfolio Messages](https://docs.google.com/spreadsheets/d/1glA7pWPYumkwPthLWkmNT4A_qhonRzZ8YsnvsnR9wT0/edit) spreadsheet with an automatic timestamp. The form accepts public submissions; keep the spreadsheet itself private.

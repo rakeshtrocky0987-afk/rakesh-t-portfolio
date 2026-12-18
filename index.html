@@ -992,78 +992,25 @@
           <div class="col-lg-7 reveal" data-delay="120">
             <div class="glass-card h-100 p-4 p-md-5">
               <h3 class="h4 mb-4">Send a Message</h3>
-              <form id="contactForm" class="needs-validation" novalidate>
-                <div class="row g-3">
-                  <div class="col-md-6">
-                    <label for="contactName" class="form-label">Your Name</label>
-                    <input
-                      type="text"
-                      class="form-control custom-input"
-                      id="contactName"
-                      name="name"
-                      placeholder="Enter your name"
-                      required
-                      minlength="2"
-                      autocomplete="name"
-                    />
-                    <div class="invalid-feedback">Please enter your name (at least 2 characters).</div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <label for="contactEmail" class="form-label">Email Address</label>
-                    <input
-                      type="email"
-                      class="form-control custom-input"
-                      id="contactEmail"
-                      name="email"
-                      placeholder="name@example.com"
-                      required
-                      autocomplete="email"
-                    />
-                    <div class="invalid-feedback">Please enter a valid email address.</div>
-                  </div>
-
-                  <div class="col-12">
-                    <label for="contactSubject" class="form-label">Subject</label>
-                    <input
-                      type="text"
-                      class="form-control custom-input"
-                      id="contactSubject"
-                      name="subject"
-                      placeholder="Internship / Software Developer Opportunity"
-                      required
-                      minlength="3"
-                    />
-                    <div class="invalid-feedback">Please enter a subject (at least 3 characters).</div>
-                  </div>
-
-                  <div class="col-12">
-                    <label for="contactMessage" class="form-label">Message</label>
-                    <textarea
-                      class="form-control custom-input"
-                      id="contactMessage"
-                      name="message"
-                      rows="5"
-                      placeholder="Write your message here..."
-                      required
-                      minlength="10"
-                    ></textarea>
-                    <div class="invalid-feedback">Please enter a message of at least 10 characters.</div>
-                  </div>
-
-                  <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2">
-                    <button type="submit" class="btn btn-neon-primary btn-lg">
-                      <i class="fa-solid fa-paper-plane me-2"></i>Send Message
-                    </button>
-                    <span class="small text-secondary-custom">
-                      <i class="fa-solid fa-lock me-1 text-neon-blue"></i> Client-side validated &amp; instant mail draft
-                    </span>
-                  </div>
+              <div class="mb-3 text-secondary-custom">
+                  Send a message using this form. Submissions are recorded with the date and time in my private contact log.
                 </div>
-
-                <!-- Form Feedback Banner -->
-                <div id="formFeedback" class="form-feedback mt-4 d-none" role="alert" aria-live="polite"></div>
-              </form>
+                <iframe
+                  class="contact-form-embed"
+                  src="https://docs.google.com/forms/d/e/1FAIpQLSfXaPIHZfb7RtoJpws-zEuEBrFdT7zBhYtzDrClY1eESEPXBQ/viewform?embedded=true"
+                  title="Contact Rakesh through Google Forms"
+                  width="100%"
+                  height="1200"
+                  frameborder="0"
+                  marginheight="0"
+                  marginwidth="0"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                >Loading…</iframe>
+                <p class="small text-secondary-custom mt-3 mb-0">
+                  Prefer a separate tab?
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXaPIHZfb7RtoJpws-zEuEBrFdT7zBhYtzDrClY1eESEPXBQ/viewform" target="_blank" rel="noopener noreferrer">Open the contact form</a>.
+                </p>
             </div>
           </div>
         </div>
