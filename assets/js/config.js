@@ -31,10 +31,6 @@ window.PORTFOLIO_CONFIG = {
     linkedinDisplay: "linkedin.com/in/rakesh-t-977834394"
   },
 
-  // Optional Google Apps Script web app URL (setup guide: docs/google-sheets-contact-log.md).
-  // Leave empty until deployment; the form then offers an email fallback.
-  messageLogEndpoint: "",
-
   // Project Links (Replace with your repository and live demo URLs)
   projects: {
     gaming: {
