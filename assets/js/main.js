@@ -546,20 +546,86 @@
     const feedback = document.getElementById("formFeedback");
     if (!form || !feedback) return;
 
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const nameInput = document.getElementById("contactName");
+    const emailInput = document.getElementById("contactEmail");
+    const subjectInput = document.getElementById("contactSubject");
+    const messageInput = document.getElementById("contactMessage");
+    const requestIdInput = form.querySelector('[name="requestId"]');
+    const parentOriginInput = form.querySelector('[name="parentOrigin"]');
+    const submitButton = form.querySelector('button[type="submit"]');
+    const emailRegex = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
+    const targetEmail = (config.socials && config.socials.email) || "rakeshtrocky0987@gmail.com";
+    const endpoint = typeof config.messageLogEndpoint === "string" ? config.messageLogEndpoint.trim() : "";
+    const submissionFrame = document.createElement("iframe");
+    submissionFrame.name = "portfolioContactSubmission";
+    submissionFrame.title = "Contact message submission";
+    submissionFrame.hidden = true;
+    submissionFrame.tabIndex = -1;
+    document.body.appendChild(submissionFrame);
+
+    let pendingRequestId = "";
+    let submissionTimer = null;
+    const originalButtonContent = submitButton ? submitButton.innerHTML : "";
 
     function showFeedback(message, isSuccess) {
       feedback.className = `form-feedback mt-4 ${isSuccess ? "is-success" : "is-error"}`;
       feedback.innerHTML = message;
     }
 
+    function setSubmitting(isSubmitting) {
+      if (!submitButton) return;
+      submitButton.disabled = isSubmitting;
+      submitButton.innerHTML = isSubmitting
+        ? '<i class="fa-solid fa-spinner fa-spin me-2" aria-hidden="true"></i>Saving message…'
+        : originalButtonContent;
+    }
+
+    function isAppsScriptOrigin(origin) {
+      try {
+        const hostname = new URL(origin).hostname;
+        return hostname === "script.google.com" ||
+          hostname === "script.googleusercontent.com" ||
+          hostname.endsWith(".script.googleusercontent.com");
+      } catch (_error) {
+        return false;
+      }
+    }
+
+    window.addEventListener("message", (event) => {
+      const result = event.data;
+      if (!isAppsScriptOrigin(event.origin) ||
+          !result ||
+          result.type !== "portfolio-contact-result" ||
+          result.requestId !== pendingRequestId) {
+        return;
+      }
+
+      if (submissionTimer) window.clearTimeout(submissionTimer);
+      pendingRequestId = "";
+      setSubmitting(false);
+
+      if (result.status === "success") {
+        showFeedback(
+          `<i class="fa-solid fa-circle-check me-2"></i>Thank you, <strong>${escapeHtml(nameInput.value.trim())}</strong>! Your message was saved with its submission time. I’ll follow up at <strong>${escapeHtml(emailInput.value.trim())}</strong>.`,
+          true
+        );
+        form.reset();
+        return;
+      }
+
+      const message = result.status === "rate_limited"
+        ? "Please wait a little before sending another message."
+        : result.status === "invalid"
+          ? "Please check your name, email, subject, and message, then try again."
+          : "The message could not be saved. Please try again or email me directly.";
+      showFeedback(
+        `<i class="fa-solid fa-circle-exclamation me-2"></i>${message}`,
+        false
+      );
+    });
+
     form.addEventListener("submit", (event) => {
       event.preventDefault();
-
-      const nameInput = document.getElementById("contactName");
-      const emailInput = document.getElementById("contactEmail");
-      const subjectInput = document.getElementById("contactSubject");
-      const messageInput = document.getElementById("contactMessage");
 
       const nameVal = nameInput.value.trim();
       const emailVal = emailInput.value.trim();
@@ -580,20 +646,61 @@
 
       form.classList.remove("was-validated");
 
-      const targetEmail = (config.socials && config.socials.email) || "rakeshtrocky0987@gmail.com";
-      const mailtoSubject = encodeURIComponent(`[Portfolio] ${subjectVal}`);
-      const mailtoBody = encodeURIComponent(`Name: ${nameVal}\nEmail: ${emailVal}\n\n${messageVal}`);
-      const mailtoLink = `mailto:${targetEmail}?subject=${mailtoSubject}&body=${mailtoBody}`;
+      if (!endpoint) {
+        const mailtoSubject = encodeURIComponent(`[Portfolio] ${subjectVal}`);
+        const mailtoBody = encodeURIComponent(`Name: ${nameVal}\\nEmail: ${emailVal}\\n\\n${messageVal}`);
+        const mailtoLink = `mailto:${targetEmail}?subject=${mailtoSubject}&body=${mailtoBody}`;
+        showFeedback(
+          `<i class="fa-solid fa-circle-exclamation me-2"></i>The Google Sheet connection is not configured yet. You can still <a href="${mailtoLink}" class="text-decoration-underline fw-semibold">send this message by email</a> or reach me at <strong>${escapeHtml(targetEmail)}</strong>.`,
+          false
+        );
+        return;
+      }
 
+      let endpointUrl;
+      try {
+        endpointUrl = new URL(endpoint);
+        const isExpectedEndpoint = endpointUrl.protocol === "https:" &&
+          endpointUrl.hostname === "script.google.com" &&
+          endpointUrl.pathname.includes("/macros/s/") &&
+          endpointUrl.pathname.endsWith("/exec");
+        if (!isExpectedEndpoint) throw new Error("Unexpected endpoint");
+      } catch (_error) {
+        showFeedback(
+          '<i class="fa-solid fa-circle-exclamation me-2"></i>The message log endpoint is not configured correctly. Please email me directly.',
+          false
+        );
+        return;
+      }
+
+      const requestId = window.crypto && typeof window.crypto.randomUUID === "function"
+        ? window.crypto.randomUUID()
+        : `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+      requestIdInput.value = requestId;
+      parentOriginInput.value = window.location.origin;
+      pendingRequestId = requestId;
+      setSubmitting(true);
       showFeedback(
-        `<i class="fa-solid fa-circle-check me-2"></i>Thank you, <strong>${escapeHtml(nameVal)}</strong>! Your message is validated. <a href="${mailtoLink}" class="text-decoration-underline fw-semibold ms-1">Open in your email app</a> or reach me directly at <strong>${escapeHtml(targetEmail)}</strong>.`,
+        '<i class="fa-solid fa-spinner fa-spin me-2"></i>Saving your message…',
         true
       );
 
-      form.reset();
+      form.method = "POST";
+      form.action = endpointUrl.href;
+      form.target = submissionFrame.name;
+      submissionTimer = window.setTimeout(() => {
+        if (pendingRequestId !== requestId) return;
+        pendingRequestId = "";
+        setSubmitting(false);
+        showFeedback(
+          '<i class="fa-solid fa-circle-exclamation me-2"></i>No save confirmation arrived. Check the sheet before sending again.',
+          false
+        );
+      }, 20000);
+
+      HTMLFormElement.prototype.submit.call(form);
     });
   }
-
   /**
    * Initialize all portfolio modules once DOM is ready.
    */
