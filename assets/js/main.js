@@ -553,7 +553,7 @@
     const requestIdInput = form.querySelector('[name="requestId"]');
     const parentOriginInput = form.querySelector('[name="parentOrigin"]');
     const submitButton = form.querySelector('button[type="submit"]');
-    const emailRegex = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     const targetEmail = (config.socials && config.socials.email) || "rakeshtrocky0987@gmail.com";
     const endpoint = typeof config.messageLogEndpoint === "string" ? config.messageLogEndpoint.trim() : "";
     const submissionFrame = document.createElement("iframe");
@@ -648,7 +648,7 @@
 
       if (!endpoint) {
         const mailtoSubject = encodeURIComponent(`[Portfolio] ${subjectVal}`);
-        const mailtoBody = encodeURIComponent(`Name: ${nameVal}\\nEmail: ${emailVal}\\n\\n${messageVal}`);
+        const mailtoBody = encodeURIComponent(`Name: ${nameVal}\nEmail: ${emailVal}\n\n${messageVal}`);
         const mailtoLink = `mailto:${targetEmail}?subject=${mailtoSubject}&body=${mailtoBody}`;
         showFeedback(
           `<i class="fa-solid fa-circle-exclamation me-2"></i>The Google Sheet connection is not configured yet. You can still <a href="${mailtoLink}" class="text-decoration-underline fw-semibold">send this message by email</a> or reach me at <strong>${escapeHtml(targetEmail)}</strong>.`,
