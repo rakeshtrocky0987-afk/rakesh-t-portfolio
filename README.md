@@ -33,3 +33,8 @@ Open `assets/js/config.js` to update:
 - `profileImage` (path to your headshot)
 - `projects` (GitHub repository URLs and live demo URLs)
 - `certifications` (optional array of verified certifications)
+
+
+## Contact Form Message Log
+
+The contact form can append submissions and UTC receipt times to a private Google Sheet using Google Apps Script. Follow [the setup guide](docs/google-sheets-contact-log.md) and set `messageLogEndpoint` in `assets/js/config.js` to the deployed web app URL.
