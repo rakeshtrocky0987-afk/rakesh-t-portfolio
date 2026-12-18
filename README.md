@@ -35,6 +35,6 @@ Open `assets/js/config.js` to update:
 - `certifications` (optional array of verified certifications)
 
 
-## Contact Form Message Log
+## Contact Form and Message Log
 
-The contact form can append submissions and UTC receipt times to a private Google Sheet using Google Apps Script. Follow [the setup guide](docs/google-sheets-contact-log.md) and set `messageLogEndpoint` in `assets/js/config.js` to the deployed web app URL.
+The contact section embeds the [Portfolio Contact Form](https://docs.google.com/forms/d/e/1FAIpQLSfXaPIHZfb7RtoJpws-zEuEBrFdT7zBhYtzDrClY1eESEPXBQ/viewform). Submissions are saved to the private [Rakesh Portfolio Messages](https://docs.google.com/spreadsheets/d/1glA7pWPYumkwPthLWkmNT4A_qhonRzZ8YsnvsnR9wT0/edit) spreadsheet with an automatic timestamp. The form accepts public submissions; keep the spreadsheet itself private.
