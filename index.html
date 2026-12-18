@@ -993,6 +993,12 @@
             <div class="glass-card h-100 p-4 p-md-5">
               <h3 class="h4 mb-4">Send a Message</h3>
               <form id="contactForm" class="needs-validation" novalidate>
+                <div class="contact-honeypot" aria-hidden="true">
+                  <label for="contactWebsite">Leave this field empty</label>
+                  <input id="contactWebsite" name="website" type="text" tabindex="-1" autocomplete="off" />
+                </div>
+                <input type="hidden" name="parentOrigin" value="" />
+                <input type="hidden" name="requestId" value="" />
                 <div class="row g-3">
                   <div class="col-md-6">
                     <label for="contactName" class="form-label">Your Name</label>
@@ -1056,7 +1062,7 @@
                       <i class="fa-solid fa-paper-plane me-2"></i>Send Message
                     </button>
                     <span class="small text-secondary-custom">
-                      <i class="fa-solid fa-lock me-1 text-neon-blue"></i> Client-side validated &amp; instant mail draft
+                      <i class="fa-solid fa-lock me-1 text-neon-blue"></i> Messages are saved to a private contact log when connected
                     </span>
                   </div>
                 </div>
