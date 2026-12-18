@@ -94,8 +94,8 @@ function sha256Hex_(value) {
 
 function responsePage_(status, requestId, parentOrigin) {
   const candidate = String(parentOrigin || "");
-  const isHttpsOrigin = /^https:\/\/[a-z0-9.-]+(?::\\d+)?$/i.test(candidate);
-  const isLocalOrigin = /^http:\/\/(localhost|127\.0\.0\.1)(?::\\d+)?$/i.test(candidate);
+  const isHttpsOrigin = /^https:\/\/[a-z0-9.-]+(?::\d+)?$/i.test(candidate);
+  const isLocalOrigin = /^http:\/\/(localhost|127\.0\.0\.1)(?::\d+)?$/i.test(candidate);
   const targetOrigin = isHttpsOrigin || isLocalOrigin ? candidate : "*";
   const payload = JSON.stringify({
     type: "portfolio-contact-result",
